@@ -1,0 +1,1 @@
+Imagine a Glossary for A-level Computer science. Well imagine no longer, it now exists... Basically this is a bit of fun to help my A-level students.  It uses tkinter, because its in the standard library.
